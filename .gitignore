@@ -1,0 +1,6 @@
+data/
+*.pth
+*.png
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
